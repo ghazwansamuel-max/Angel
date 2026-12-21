@@ -2,9 +2,9 @@
 #PLAYLIST:Arabic IPTV
 
 #EXTINF:-1 tvg-id="ABNsat.iq@SD" tvg-logo="https://i.imgur.com/WhPlJzh.jpeg" group-title="Religious",ABNsat (720p)
-https://mediaserver.abnvideos.com/streams/abnsat.m3u8
+https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 
-tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Movies",Aflam 
+#EXTINF:-1 tvg-id="Aflam.sa@SD" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Movies",Aflam
 http://185.9.2.18/chid_615/index.m3u8
 
 #EXTINF:-1 tvg-id="Aflam.sa@SD" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Movies",Aflam (1080p)
