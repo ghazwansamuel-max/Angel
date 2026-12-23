@@ -92,11 +92,11 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e9
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC Action.eg@HD" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="General",MBC Action 
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 http://185.9.2.18/chid_378/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC Max.eg@HD" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="General",MBC MAX
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
 http://185.9.2.18/chid_379/index.m3u8
 
 #EXTINF:-1 tvg-name="MBC Bollywood" tvg-logo="https://i.imgur.com/TTAGFHG.png" tvg-id="MBCBollywood.ae" tvg-chno="9" tvg-country="AE" group-title="General",MBC Bollywood
